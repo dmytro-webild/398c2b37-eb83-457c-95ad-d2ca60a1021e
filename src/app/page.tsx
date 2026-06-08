@@ -77,7 +77,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/view-castle-with-fog-nature-landscape_23-2150743784.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/view-castle-with-fog-nature-landscape_23-2150743784.jpg?_wi=1"
       imageAlt="Fantasy Shaqlawa Castle against a sunset mountain backdrop"
       mediaAnimation="slide-up"
     />
@@ -88,7 +88,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Step into a Fairytale World"
       description="Nestled amidst the majestic mountains of Shaqlawa, our castle is an architectural marvel blending ancient charm with whimsical fantasy. Every corner offers a picturesque backdrop, inviting visitors to immerse themselves in a magical experience unlike any other. Explore our beautifully manicured gardens, intricate courtyards, and grand halls."
-      imageSrc="http://img.b2bpic.net/free-photo/king-palace-shiva-kingdom-mahal_1376-61.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/king-palace-shiva-kingdom-mahal_1376-61.jpg?_wi=1"
       imageAlt="Interior view of Fantasy Shaqlawa Castle, showcasing intricate architecture"
     />
   </div>
@@ -103,19 +103,19 @@ export default function LandingPage() {
         {
           title: "Instagrammable Locations",
           description: "Discover countless spots perfect for your next viral photo, set against breathtaking mountain scenery and unique castle architecture.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-teenage-girl-recording-reels-herself-outdoors-social-media_23-2149749778.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-teenage-girl-recording-reels-herself-outdoors-social-media_23-2149749778.jpg?_wi=1",
           imageAlt: "A tourist taking a photo of Fantasy Shaqlawa Castle",
         },
         {
           title: "Family-Friendly Activities",
           description: "Engage in scavenger hunts, interact with costumed characters, and enjoy spacious areas for children to play and explore safely.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-squeezing-lady-s-hand_23-2148293882.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-squeezing-lady-s-hand_23-2148293882.jpg?_wi=1",
           imageAlt: "A family enjoying activities within the castle grounds",
         },
         {
           title: "Authentic Cultural Touches",
           description: "Experience local folklore, traditional music, and artisan crafts, celebrating the rich heritage of Kurdistan within our magical setting.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-little-red-riding-hood_23-2149165034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-little-red-riding-hood_23-2149165034.jpg?_wi=1",
           imageAlt: "Traditional cultural performance at Fantasy Shaqlawa Castle",
         },
       ]}
@@ -205,7 +205,7 @@ export default function LandingPage() {
           tag: "Photography Enthusiast",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-shot-smiling-attractive-female-tourist-yellow-coat-carries-rucsack_273609-25705.jpg",
           avatarAlt: "Anya Sharma",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-castle-with-fog-nature-landscape_23-2150743784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-castle-with-fog-nature-landscape_23-2150743784.jpg?_wi=2",
           imageAlt: "happy young woman smiling portrait",
         },
         {
@@ -217,7 +217,7 @@ export default function LandingPage() {
           tag: "International Tourist",
           avatarSrc: "http://img.b2bpic.net/free-photo/traveler-photographer-studio-portrait-handsome-bearded_613910-12325.jpg",
           avatarAlt: "Omar Hussein",
-          imageSrc: "http://img.b2bpic.net/free-photo/king-palace-shiva-kingdom-mahal_1376-61.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/king-palace-shiva-kingdom-mahal_1376-61.jpg?_wi=2",
           imageAlt: "happy young woman smiling portrait",
         },
         {
@@ -229,7 +229,7 @@ export default function LandingPage() {
           tag: "Family Visitor",
           avatarSrc: "http://img.b2bpic.net/free-photo/family-forest_1303-4665.jpg",
           avatarAlt: "Al-Saadi Family",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-teenage-girl-recording-reels-herself-outdoors-social-media_23-2149749778.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-teenage-girl-recording-reels-herself-outdoors-social-media_23-2149749778.jpg?_wi=2",
           imageAlt: "happy young woman smiling portrait",
         },
         {
@@ -241,7 +241,7 @@ export default function LandingPage() {
           tag: "Travel Blogger",
           avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-smiling-model-with-afro-curls-hairstyle-dressed-summer-hipster-white-dress_158538-639.jpg",
           avatarAlt: "Lana Zaki",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-squeezing-lady-s-hand_23-2148293882.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-squeezing-lady-s-hand_23-2148293882.jpg?_wi=2",
           imageAlt: "happy young woman smiling portrait",
         },
         {
@@ -253,7 +253,7 @@ export default function LandingPage() {
           tag: "Couple's Retreat",
           avatarSrc: "http://img.b2bpic.net/free-photo/cheerful-man-with-mustache-glasses-light-shirt-smiling-with-woman-with-short-hair-striped-blue-clothes-park_197531-19164.jpg",
           avatarAlt: "Mr. & Mrs. Kadir",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-little-red-riding-hood_23-2149165034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-little-red-riding-hood_23-2149165034.jpg?_wi=2",
           imageAlt: "happy young woman smiling portrait",
         },
       ]}
