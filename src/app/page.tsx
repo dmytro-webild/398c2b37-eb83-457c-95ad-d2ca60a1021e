@@ -69,11 +69,11 @@ export default function LandingPage() {
       background={{
         variant: "downward-rays-static-grid",
       }}
-      logoText="Fantasy Shaqlawa Castle"
-      description="Discover the most enchanting photo destination in Erbil's mountains. A magical escape where fantasy meets reality, surrounded by breathtaking natural beauty. Open daily 9 AM"
+      logoText="FANTASY TOWN SHAQLAWA"
+      description="سیحراویترین شوێنی وێنەگرتن لە پارێزگای هەولێر. هەڵهاتنێکی ئەفسوناویە کە فانتاسیا لەگەڵ راستیدا یەکدەگرێتەوە، دەورە دراوە بە جوانی سروشتی هەناسەبڕکێ. ڕۆژانە کاتژمێر ٩ی بەیانی کراوە دەبێت"
       buttons={[
         {
-          text: "Plan Your Visit",
+          text: "پلانی سەردانەکەت دابنێ",
           href: "#contact",
         },
       ]}
@@ -86,8 +86,8 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <MediaAbout
       useInvertedBackground={true}
-      title="Step into a Fairytale World"
-      description="Nestled amidst the majestic mountains of Shaqlawa, our castle is an architectural marvel blending ancient charm with whimsical fantasy. Every corner offers a picturesque backdrop, inviting visitors to immerse themselves in a magical experience unlike any other. Explore our beautifully manicured gardens, intricate courtyards, and grand halls."
+      title="هەنگاو بنێنە ناو جیهانێکی چیرۆکی ئەفسانەیی"
+      description="لە بەرامبەر دیمەنە هەناسەبڕکێکانی بەرزاییەکانی شەقڵاوە، قەڵاکەمان نوێنەرایەتی دەستکەوتێکی گرینگ دەکات لە تەلارسازی میراتیدا. میوانەکان پێشوازییان لێدەکرێت لە جیهانێکی ڕەنگینیی کۆکراوەدا - لە باخچە پەیکەرسازییەکان و حەوشە ڕازاوەییەکانەوە تا دەگاتە گەورەیی هۆڵە ئاهەنگەکانی - هەر توخمێک ڕێزگرتنێکی بە ئەنقەست بۆ کاری دەستی و میراتی کولتووری"
       imageSrc="http://img.b2bpic.net/free-photo/king-palace-shiva-kingdom-mahal_1376-61.jpg?_wi=1"
       imageAlt="Interior view of Fantasy Shaqlawa Castle, showcasing intricate architecture"
     />
@@ -119,8 +119,8 @@ export default function LandingPage() {
           imageAlt: "Traditional cultural performance at Fantasy Shaqlawa Castle",
         },
       ]}
-      title="Unforgettable Experiences Await"
-      description="Beyond the stunning views, we offer a range of amenities and activities designed to captivate every visitor. From guided historical tours to serene picnic spots, every moment spent here is a treasure."
+      title="ئەزموونی لەبیرنەکراو چاوەڕێ دەکەین"
+      description=" پابەندبوونمان بە ئەزموونێکی ناوازەی میوان لە هەموو وردەکارییەکدا ڕەنگ دەداتەوە. لە گەشتە ڕێنمایی کراوەکانەوە کە گێڕانەوەی مێژوویی دەوڵەمەندی قەڵاکە ڕووناک دەکەنەوە، تا دەگاتە جوانترین دیمەنەکانی سروشتدا، هەر ئاسانکارییەک بە بیرکردنەوە دیزاین کراوە بۆ گۆڕینی سەردانێک بۆ یادەوەرییەکی بەردەوام و  بەنرخ"
     />
   </div>
 
